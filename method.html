@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method · Black Box</title>
+<meta name="description" content="Black Box: what India's parties promised before each election, who won, and what the winning government did.">
+<link rel="stylesheet" href="static/style.css">
+<script src="static/chart.umd.min.js"></script><script src="static/charts.js"></script><script src="static/map.js"></script>
+</head>
+<body data-root="">
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Black<span>Box</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="centre.html">Centre</a></li><li><a href="states.html">States</a></li><li><a href="library.html">Manifesto library</a></li><li><a href="method.html" class="active" aria-current="page">Method</a></li><li><a href="glossary.html">Glossary</a></li></ul></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Method</h1>
+<h2>Rules</h2>
+<ul><li><strong>Never guess.</strong> If no source we hold records something, it's shown as <em>unknown</em>.</li>
+<li><strong>Every row has a source.</strong> Secondary sources (Wikipedia) are labelled and will be replaced with official records when found.</li>
+<li><strong>Same rules for every party.</strong></li></ul>
+<h2>Scope</h2>
+<p>Lok Sabha 1999, 2004, 2009, 2014, 2019 and 2024, and every Vidhan Sabha election from 2010 to 2026: 105 elections. A <em>major party</em> has at least 5% of the vote, or (for the Lok Sabha) at least 10 seats.</p>
+<h2>Sources</h2>
+<ul><li><strong>Results 1999 to early 2023:</strong> TCPD Indian Elections Data v2.0 (Ashoka University), from candidate-level rows added up to party totals. Checked: seats add up to the house size, and vote shares to about 100%.</li>
+<li><strong>Later results:</strong> Election Commission result pages, recovered from Internet Archive copies; where none survive, Wikipedia (marked secondary).</li>
+<li><strong>Governments:</strong> TCPD Chief Ministers dataset where it passes a date check, otherwise the Wikipedia election article, cross-checked against the party each Chief Minister won their own seat on.</li>
+<li><strong>Manifestos:</strong> party websites and libraries (via the Internet Archive), IndiaSpend, OpenCity, and Audit India's manifesto library. Every file is checked by its cover or text before it's listed.</li></ul>
+<h2>Known issues we flagged</h2>
+<ul class="small"><li>VS-Tripura-2013: TCPD-CMID rows rejected (first CM starts 2008-03-10, -1789 days from poll month). Using Wikipedia first govt only.</li><li>VS-Tripura-2018: TCPD-CMID rows rejected (first CM starts 2013-03-02, -1825 days from poll month; name disagrees with Wikipedia &#39;Biplab Kumar Deb&#39;). Using Wikipedia first govt only.</li><li>VS-Goa-2022: TCPD-CMID rows rejected (first CM starts 2019-09-17, -896 days from poll month). Using Wikipedia first govt only.</li><li>VS-Nagaland-2023: Wikipedia says Neiphiu Rio&#39;s party is &#39;Naga People Front&#39;, but TCPD candidate data shows they won their seat as NDPP in this election. Using NDPP.</li><li>VS-Tripura-2023: TCPD-CMID rows rejected (first CM starts 2018-03-09, -1818 days from poll month; name disagrees with Wikipedia &#39;Manik Saha&#39;). Using Wikipedia first govt only.</li><li>29 Nov 2026 audit (all 130 rows; 2+ sources per changed value; log in clean/governments_audit_changes.json): governing party corrected for Delhi 2013 (Kejriwal, AAP, not Harsh Vardhan), Maharashtra 2019 (Fadnavis BJP 3-day term first; Uddhav SHS and Shinde SHS added as G2/G3), Bihar 2025 (Nitish Kumar JD(U) first; Samrat Choudhary BJP from 2026-04-15). 13 mid-term rows added; all start/end dates filled (32 &#39;incumbent&#39;); President&#39;s Rule periods noted in coverage. Alliance mostly still &#39;unknown&#39;.</li></ul>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <p>Built by Aditi Goyal. Independent and non-partisan: not affiliated with any party, the Election Commission of India or any government. Work in progress: older state elections are being added, newest first.</p>
+  <p>Spotted a mistake? <a href="https://github.com/Aditigoyal2496/black-box/issues" rel="noopener" target="_blank">Report a correction</a> with the page and a source; every correction is checked and logged.</p>
+  <p>Election data: TCPD Indian Elections Data v2.0, Trivedi Centre for Political Data, Ashoka University (no endorsement implied), the Election Commission of India and Wikipedia (marked as secondary). Anything we can't source is shown as <em>unknown</em>. Built 30 Nov 2026.</p>
+</div></footer>
+<script type="application/json" id="gloss-data">[{"term": "Lok Sabha", "aliases": [], "text": "The lower house of India's Parliament. Its 543 members (MPs) are directly elected; the party or alliance with a majority forms the central government and picks the Prime Minister."}, {"term": "Vidhan Sabha", "aliases": [], "text": "A state's legislative assembly. Its members (MLAs) are directly elected; the majority party or alliance forms the state government and picks the Chief Minister."}, {"term": "MP", "aliases": [], "text": "Member of Parliament: someone elected to the Lok Sabha."}, {"term": "MLA", "aliases": [], "text": "Member of the Legislative Assembly: someone elected to a state's Vidhan Sabha."}, {"term": "Chief Minister", "aliases": [], "text": "The head of a state government, usually the leader of the party or alliance with a majority in the Vidhan Sabha."}, {"term": "Prime Minister", "aliases": [], "text": "The head of the central government, usually the leader of the party or alliance with a majority in the Lok Sabha."}, {"term": "manifesto", "aliases": [], "text": "The document a party publishes before an election listing what it will do if elected. Parties give them names like Sankalp Patra, Nyay Patra or Vision Document."}, {"term": "vote share", "aliases": [], "text": "The percentage of all valid votes cast that went to a party."}, {"term": "coalition", "aliases": [], "text": "A government formed by two or more parties together when no single party has a majority."}, {"term": "alliance", "aliases": [], "text": "A pre-election arrangement between parties to contest together, such as the NDA (led by the BJP) or the UPA / INDIA bloc (led by the Congress)."}, {"term": "President's rule", "aliases": [], "text": "Direct central rule of a state, imposed when no stable state government can be formed."}, {"term": "by-election", "aliases": [], "text": "A poll for a single seat that falls vacant mid-term. This site counts general elections only."}, {"term": "major party", "aliases": [], "text": "On this site: a party with at least 5% of the vote, or (for the Lok Sabha) at least 10 seats. These are the parties whose manifestos are collected."}, {"term": "unknown", "aliases": [], "text": "Used whenever no source we hold records a value. Black Box never fills a gap with a guess."}]</script>
+<script src="static/gloss.js"></script>
+</body></html>
